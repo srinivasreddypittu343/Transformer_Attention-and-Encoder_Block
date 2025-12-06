@@ -1,9 +1,8 @@
 # Srinivas Reddy Pittu (700777009)
 
-# Transformer_Attention-and-Encoder_Block
+# Transformer_Attention-and-Encoder Block
 
-This repository contains coding solutions for **Home Assignment 5 – Part B** of CS5710 Machine Learning.  
-It focuses on key components of the **Transformer architecture**, including:
+This repository contains coding solutions for:
 
 - Scaled dot-product attention implemented with **NumPy**
 - A simplified Transformer encoder block implemented with **PyTorch**
