@@ -25,9 +25,7 @@ This repository contains coding solutions for:
 - Weighted sum of value vectors to generate context  
 - Uses the standard attention formula:
 
-  \[
-  \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
-  \]
+ <img width="359" height="75" alt="image" src="https://github.com/user-attachments/assets/ef346e22-a786-4ba1-9a0c-c6aa66117490" />
 
 ### Goal
 
